@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Library</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #222;
+  color: white;
+  min-height: 100vh;
+  padding: 20px 10px;
+}
+
+.sidebar h2 {
+  color: #00ff88;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.sidebar ul li a:hover {
+  color: #00ff88;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.main-content h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Card design */
+.card {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #222;
+}
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>📚 College Library</h2>
+    <ul>
+      <li><a href="#">🏠 Dashboard</a></li>
+      <li><a href="#">📖 Books</a></li>
+      <li><a href="#">📅 Due Dates</a></li>
+      <li><a href="#">🔔 Notifications</a></li>
+      <li><a href="#">⚙ Settings</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    <h2>Welcome, Student</h2>
+    <div class="card">
+      <h3>Borrowed Books</h3>
+      <p>3 books borrowed</p>
+      <p><b>Due:</b> Aug 25</p>
+    </div>
+
+    <div class="card">
+      <h3>New Arrivals</h3>
+      <p>Latest Science Fiction Programming Books</p>
+    </div>
+
+    <div class="card">
+      <h3>Library Hours</h3>
+      <p>Mon–Fri: 9am – 6pm</p>
+      <p>Sat: 10am – 4pm</p>
+    </div>
+
+    <div class="card">
+      <h3>Notices</h3>
+      <p>Library closed on Aug 20</p>
+      <p>Book fair next week</p>
+    </div>
+  </div>
+</body>
+</html>
